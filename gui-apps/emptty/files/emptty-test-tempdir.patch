@@ -1,0 +1,53 @@
+--- a/src/desktop_test.go
++++ b/src/desktop_test.go
+@@ -2,7 +2,6 @@
+ 
+ import (
+ 	"fmt"
+-	"os"
+ 	"os/user"
+ 	"testing"
+ )
+@@ -277,15 +276,13 @@
+ 
+ 	currentUser, _ := user.Current()
+ 	usr := getSysuser(currentUser)
+-	usr.homedir = "/tmp/emptty-test/"
++	usr.homedir = t.TempDir()
+ 
+ 	setUserLastSession(usr, d)
+ 
+ 	if !fileExists(usr.homedir + pathLastSession) {
+ 		t.Error("TestSetUserLastSession: last session is not being saved")
+ 	}
+-
+-	os.RemoveAll(usr.homedir)
+ }
+ 
+ func TestListAllDesktops(t *testing.T) {
+--- a/src/login_test.go
++++ b/src/login_test.go
+@@ -2,6 +2,7 @@
+ 
+ import (
+ 	"os"
++	"path/filepath"
+ 	"strconv"
+ 	"strings"
+ 	"sync"
+@@ -87,7 +88,7 @@
+ }
+ 
+ func TestReadWriteRetryFile(t *testing.T) {
+-	retryPath := "/tmp/emptty-test/retry"
++	retryPath := filepath.Join(t.TempDir(), "retry")
+ 
+ 	for i := 0; i < 5; i++ {
+ 		writeRetryFile(retryPath, 4+i, float64(123.456+float64(i)))
+@@ -98,6 +99,4 @@
+ 			t.Error("TestReadWriteRetryFile: Unexpected values returned")
+ 		}
+ 	}
+-
+-	os.RemoveAll(retryPath)
+ }
