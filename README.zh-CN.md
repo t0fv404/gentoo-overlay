@@ -8,5 +8,4 @@
 
 ## 软件包说明
 
-- **Helix：** 从 [Erasin 分支仓库的 `local-dev` 分支](https://github.com/erasin/helix/tree/local-dev)构建。定制版说明见 [`erasin/helix-config`](https://github.com/erasin/helix-config)。
-- **emptty：** 从[上游仓库](https://github.com/tvrzna/emptty)构建，ebuild 参考了 [amano-kenji 的 overlay 中的 `gui-apps/emptty` 软件包](https://codeberg.org/amano.kenji/gentoo-overlay/src/branch/master/gui-apps/emptty)。
+无

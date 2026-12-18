@@ -8,5 +8,4 @@
 
 ## Package notes
 
-- **Helix:** Builds from the [`local-dev` branch of Erasin’s fork](https://github.com/erasin/helix/tree/local-dev). See [`erasin/helix-config`](https://github.com/erasin/helix-config) for details about this customized build.
-- **emptty:** Builds from [upstream](https://github.com/tvrzna/emptty). The ebuild uses the [`gui-apps/emptty` package in amano-kenji’s overlay](https://codeberg.org/amano.kenji/gentoo-overlay/src/branch/master/gui-apps/emptty) as a reference.
+nothing
