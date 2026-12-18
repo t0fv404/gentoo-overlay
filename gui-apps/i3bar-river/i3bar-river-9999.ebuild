@@ -8,8 +8,8 @@ RUST_MIN_VER="1.87.0"
 inherit cargo git-r3
 
 DESCRIPTION="i3bar-compatible status bar for Wayland compositors"
-HOMEPAGE="https://github.com/MaxVerevkin/i3bar-river"
-EGIT_REPO_URI="https://github.com/MaxVerevkin/i3bar-river.git"
+HOMEPAGE="https://github.com/t0fv404/i3bar-river"
+EGIT_REPO_URI="https://github.com/t0fv404/i3bar-river.git"
 EGIT_BRANCH="master"
 
 LICENSE="GPL-3"
