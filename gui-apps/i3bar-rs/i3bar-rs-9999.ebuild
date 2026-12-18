@@ -8,15 +8,15 @@ RUST_MIN_VER="1.87.0"
 inherit cargo git-r3
 
 DESCRIPTION="i3bar-compatible status bar for Wayland compositors"
-HOMEPAGE="https://github.com/t0fv404/i3bar-river"
-EGIT_REPO_URI="https://github.com/t0fv404/i3bar-river.git"
+HOMEPAGE="https://github.com/t0fv404/i3bar-rs"
+EGIT_REPO_URI="https://github.com/t0fv404/i3bar-rs.git"
 EGIT_BRANCH="master"
 
 LICENSE="GPL-3"
 # Licenses of bundled Rust dependencies.
 LICENSE+=" Apache-2.0 Apache-2.0-with-LLVM-exceptions MIT Unicode-3.0"
 SLOT="0"
-IUSE="+hyprland +niri +river"
+IUSE="+niri +river-classic"
 
 DEPEND="
 	dev-libs/glib:2
@@ -36,9 +36,8 @@ src_configure() {
 	# Leave binary stripping to Portage instead of Cargo's release profile.
 	export CARGO_PROFILE_RELEASE_STRIP=none
 	local myfeatures=(
-		$(usev hyprland)
 		$(usev niri)
-		$(usev river)
+		$(usev river-classic)
 	)
 	cargo_src_configure --frozen --no-default-features
 }

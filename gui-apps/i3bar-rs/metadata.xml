@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<!-- maintainer-needed -->
+	<use>
+		<flag name="niri">Read workspace information from niri</flag>
+		<flag name="river-classic">Read tags and layout information via the river-classic protocols</flag>
+	</use>
+	<upstream>
+		<bugs-to>https://github.com/t0fv404/i3bar-rs/issues</bugs-to>
+		<remote-id type="github">t0fv404/i3bar-rs</remote-id>
+	</upstream>
+</pkgmetadata>
